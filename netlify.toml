@@ -1,0 +1,9 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  base = "netflix-clone"
+  command = "npm run build"
+  publish = "build"
+
+[build.environment]
+  PUBLIC_URL = "/"
